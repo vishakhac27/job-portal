@@ -1,0 +1,84 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* Full screen background */
+.login-page {
+  min-height: 100vh;
+  width: 100%;
+  background: linear-gradient(
+    135deg,
+    #E6E6FA 0%,
+    #C8A2FF 40%,
+    #6A0DAD 100%
+  );
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Decorative circle */
+.login-page::before {
+  content: "";
+  position: absolute;
+  width: 350px;
+  height: 350px;
+  background: rgba(255,255,255,0.12);
+  border-radius: 50%;
+  top: -100px;
+  right: -100px;
+}
+
+/* Login card */
+.login-card {
+  width: 420px;
+  border-radius: 20px;
+  border: none;
+  background: rgba(255,255,255,0.95);
+  backdrop-filter: blur(12px);
+  padding: 20px;
+  box-shadow: 0 15px 40px rgba(0,0,0,0.15);
+}
+
+/* Heading */
+.text-purple {
+  color: #4B0082;
+  font-weight: 700;
+}
+
+/* Inputs */
+.login-card .form-control,
+.login-card .form-select {
+  border-radius: 12px;
+  padding: 12px;
+  border: 1px solid #ddd;
+}
+
+.login-card .form-control:focus,
+.login-card .form-select:focus {
+  border-color: #6A0DAD;
+  box-shadow: 0 0 0 0.2rem rgba(106,13,173,0.15);
+}
+
+/* Button */
+.btn-purple {
+  background-color: #6A0DAD;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 12px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-purple:hover {
+  background-color: #4B0082;
+  color: white;
+  transform: translateY(-2px);
+}
