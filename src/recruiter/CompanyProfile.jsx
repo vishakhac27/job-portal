@@ -106,12 +106,14 @@ const CompanyProfile = ({ user }) => {
 
             </div>
 
-            <button
-              className="btn btn-primary mt-4 w-100"
-              onClick={() => setIsEditing(true)}
-            >
-              ✏️ Edit Company Profile
-            </button>
+          <div className="text-center">
+  <button
+    className="btn btn-purple mt-4 px-4 py-2 fw-bold rounded-pill"
+    onClick={() => setIsEditing(true)}
+  >
+    ✏️ Edit Company Profile
+  </button>
+</div>
           </>
         ) : (
           <>
@@ -186,21 +188,19 @@ const CompanyProfile = ({ user }) => {
 
               </div>
 
-              <div className="d-flex gap-2 mt-4">
+            <div className="d-flex justify-content-center gap-2 mt-4">
+  <button className="btn btn-success px-4">
+    💾 Save Profile
+  </button>
 
-                <button className="btn btn-success w-100">
-                  💾 Save Profile
-                </button>
-
-                <button
-                  type="button"
-                  className="btn btn-secondary w-100"
-                  onClick={() => setIsEditing(false)}
-                >
-                  Cancel
-                </button>
-
-              </div>
+  <button
+    type="button"
+    className="btn btn-secondary px-4"
+    onClick={() => setIsEditing(false)}
+  >
+    Cancel
+  </button>
+</div>
 
             </form>
           </>

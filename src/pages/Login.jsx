@@ -15,7 +15,10 @@ const Login = () => {
   });
 
   const handleChange = (e) => {
-    setForm({ ...form, [e.target.name]: e.target.value });
+    setForm({
+      ...form,
+      [e.target.name]: e.target.value,
+    });
   };
 
   const handleSubmit = (e) => {
@@ -27,15 +30,36 @@ const Login = () => {
     }
 
     if (!isLogin && !form.name) {
-      alert("Please enter name");
+      alert("Please enter your name");
       return;
     }
 
-    // 👉 Get existing users
     const users = JSON.parse(localStorage.getItem("users")) || [];
 
+    // =========================
+    // LOGIN
+    // =========================
     if (isLogin) {
-      // LOGIN LOGIC
+      // Admin Login
+      if (
+        form.email === "admin@talenthub.com" &&
+        form.password === "admin123" &&
+        form.role === "admin"
+      ) {
+        localStorage.setItem(
+          "user",
+          JSON.stringify({
+            name: "Admin",
+            email: "admin@talenthub.com",
+            role: "admin",
+          })
+        );
+
+        navigate("/adminDashboard");
+        return;
+      }
+
+      // Student / Recruiter Login
       const foundUser = users.find(
         (u) =>
           u.email === form.email &&
@@ -49,9 +73,27 @@ const Login = () => {
       }
 
       localStorage.setItem("user", JSON.stringify(foundUser));
+    }
 
-    } else {
-      // REGISTER LOGIC
+    // =========================
+    // REGISTER
+    // =========================
+    else {
+      // Prevent Admin Registration
+      if (form.role === "admin") {
+        alert("Admin account cannot be registered.");
+        return;
+      }
+
+      const userExists = users.find(
+        (u) => u.email === form.email
+      );
+
+      if (userExists) {
+        alert("Email already registered");
+        return;
+      }
+
       const newUser = {
         id: Date.now(),
         name: form.name,
@@ -61,34 +103,44 @@ const Login = () => {
       };
 
       users.push(newUser);
-      localStorage.setItem("users", JSON.stringify(users));
-      localStorage.setItem("user", JSON.stringify(newUser));
+
+      localStorage.setItem(
+        "users",
+        JSON.stringify(users)
+      );
+
+      localStorage.setItem(
+        "user",
+        JSON.stringify(newUser)
+      );
     }
 
-    // redirect
+    // =========================
+    // REDIRECT
+    // =========================
     if (form.role === "student") {
       navigate("/studentDashboard");
-    } else {
+    } else if (form.role === "recruiter") {
       navigate("/recruiterDashboard");
+    } else if (form.role === "admin") {
+      navigate("/adminDashboard");
     }
   };
 
   return (
     <div className="login-page d-flex align-items-center justify-content-center">
-
-      <div className="card shadow p-4 login-card">
-
+      <div className="card shadow-lg p-4 login-card">
         <h2 className="text-center mb-2 text-purple">
           {isLogin ? "Welcome Back" : "Create Account"}
         </h2>
 
         <p className="text-center text-muted">
-          {isLogin ? "Login to continue" : "Register to get started"}
+          {isLogin
+            ? "Login to continue"
+            : "Register to get started"}
         </p>
 
         <form onSubmit={handleSubmit}>
-
-          {/* NAME (ONLY REGISTER) */}
           {!isLogin && (
             <input
               type="text"
@@ -100,7 +152,6 @@ const Login = () => {
             />
           )}
 
-          {/* EMAIL */}
           <input
             type="email"
             name="email"
@@ -110,7 +161,6 @@ const Login = () => {
             onChange={handleChange}
           />
 
-          {/* PASSWORD */}
           <input
             type="password"
             name="password"
@@ -120,7 +170,6 @@ const Login = () => {
             onChange={handleChange}
           />
 
-          {/* ROLE */}
           <select
             name="role"
             className="form-select mb-3"
@@ -129,26 +178,32 @@ const Login = () => {
           >
             <option value="student">👨‍🎓 Student</option>
             <option value="recruiter">🏢 Recruiter</option>
+            <option value="admin">👑 Admin</option>
           </select>
 
-          {/* BUTTON */}
-          <button className="btn btn-purple w-100">
+          <button
+            type="submit"
+            className="btn btn-purple w-100"
+          >
             {isLogin ? "Login" : "Register"}
           </button>
-
         </form>
 
-        {/* TOGGLE */}
         <p className="text-center mt-3">
-          {isLogin ? "Don't have an account?" : "Already have an account?"}{" "}
+          {isLogin
+            ? "Don't have an account?"
+            : "Already have an account?"}{" "}
           <span
-            style={{ cursor: "pointer", color: "#6A0DAD", fontWeight: "bold" }}
+            style={{
+              cursor: "pointer",
+              color: "#6A0DAD",
+              fontWeight: "bold",
+            }}
             onClick={() => setIsLogin(!isLogin)}
           >
             {isLogin ? "Register" : "Login"}
           </span>
         </p>
-
       </div>
     </div>
   );

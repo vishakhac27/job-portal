@@ -6,15 +6,9 @@ const Navbar = ({ title }) => {
 
   return (
     <div
+      className="bg-white border-bottom px-3 py-2 d-flex justify-content-between align-items-center flex-wrap"
       style={{
-        height: "60px",
-        background: "#ffffff",
-        marginLeft: "240px",
-        display: "flex",
-        justifyContent: "space-between",
-        alignItems: "center",
-        padding: "0 20px",
-        borderBottom: "1px solid #ddd",
+        minHeight: "60px",
         position: "sticky",
         top: 0,
         zIndex: 1000,
@@ -26,11 +20,9 @@ const Navbar = ({ title }) => {
       </div>
 
       {/* RIGHT */}
-      <div className="d-flex align-items-center gap-3">
-
-        {/* USER INFO */}
-        <div className="text-end">
-          <div style={{ fontWeight: "600" }}>
+      <div className="d-flex align-items-center gap-3 flex-wrap mt-2 mt-md-0">
+        <div className="text-md-end">
+          <div className="fw-semibold">
             {user?.name || "User"}
           </div>
           <small className="text-muted">
@@ -38,11 +30,12 @@ const Navbar = ({ title }) => {
           </small>
         </div>
 
-        {/* LOGOUT */}
-        <button className="btn btn-sm btn-danger" onClick={logout}>
+        <button
+          className="btn btn-sm btn-danger"
+          onClick={logout}
+        >
           Logout
         </button>
-
       </div>
     </div>
   );

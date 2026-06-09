@@ -108,46 +108,47 @@ const ManageJobs = ({ user }) => {
         </div>
       ) : (
         filteredJobs.map((job) => (
-          <div key={job.id} className="card p-3 mb-3 shadow-sm border-0 job-card">
+          <div className="row g-4">
+  {jobs.map((job) => (
+    <div key={job.id} className="col-md-4">
+      <div className="card shadow-sm border-0 job-card">
+        <div className="card-body d-flex flex-column">
+          <div>
+            <h5>{job.title}</h5>
 
-            <div className="d-flex justify-content-between align-items-center">
+            <p className="text-muted">
+              {job.company} • {job.location}
+            </p>
 
-              <div>
-                <h5>{job.title}</h5>
-                <p className="text-muted mb-0">
-                  {job.company} • {job.location}
-                </p>
-              </div>
-
-              <span className="badge bg-primary">
-                {job.type || "Full-Time"}
-              </span>
-
-            </div>
+            <span className="badge bg-primary">
+              {job.type || "Full-Time"}
+            </span>
 
             {job.salary && (
-              <p className="mt-2 mb-1">💰 {job.salary}</p>
+              <p className="mt-3">💰 {job.salary}</p>
             )}
-
-            <div className="mt-3 d-flex gap-2">
-
-              <button
-                className="btn btn-warning btn-sm"
-                onClick={() => handleEdit(job)}
-              >
-                Edit
-              </button>
-
-              <button
-                className="btn btn-danger btn-sm"
-                onClick={() => handleDelete(job.id)}
-              >
-                Delete
-              </button>
-
-            </div>
-
           </div>
+
+          <div className="mt-auto d-flex gap-2">
+            <button
+              className="btn btn-warning btn-sm flex-fill"
+              onClick={() => handleEdit(job)}
+            >
+              Edit
+            </button>
+
+            <button
+              className="btn btn-danger btn-sm flex-fill"
+              onClick={() => handleDelete(job.id)}
+            >
+              Delete
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  ))}
+</div>
         ))
       )}
 

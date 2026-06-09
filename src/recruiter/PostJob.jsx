@@ -151,12 +151,17 @@ const PostJob = ({ user }) => {
           </div>
 
           {/* BUTTON */}
-          <button className="btn btn-primary w-100 mt-4 py-2 fw-bold job-btn">
-            🚀 Publish Job
-          </button>
-
+         
+  <button
+  className="btn btn-purple mt-4 py-2 fw-bold "
+  style={{ width: "fit-content" }}
+>
+  🚀 Publish Job
+</button>
         </form>
+     
       </div>
+      
     </div>
   );
 };

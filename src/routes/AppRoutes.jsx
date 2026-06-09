@@ -8,6 +8,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import RecruiterDashboard from "../pages/RecruiterDashboard";
 import JobDetails from "../pages/JobDetails";
+import AdminDashboard from "../pages/AdminDashboard";
 
 const AppRoutes = () => {
     return(
@@ -33,7 +34,11 @@ const AppRoutes = () => {
 
             </Route>
             <Route path="/recruiterDashboard" element={<RecruiterDashboard />} />
-              <Route path="//job/:id" element={<JobDetails />}></Route>
+              <Route path="/job/:id" element={<JobDetails />}></Route>
+
+               <Route path="/adminDashboard" element={<AdminDashboard />}>
+
+            </Route>
 
         </Routes>
         </BrowserRouter>

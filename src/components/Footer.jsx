@@ -9,18 +9,22 @@ const Footer = () => {
 
         <div className="row">
 
-          {/* BRAND */}
+      
           <div className="col-md-4 mb-4">
-            <h3 className="fw-bold text-purple">JobPortal</h3>
+               <span className="fw-bold fs-3">
+              <span className="text-white">Talent</span>
+              <span className="text-orange">Hub</span>
+            </span>
             <p className="text-muted">
               Find your dream job or hire top talent faster.
               A simple and powerful job management platform.
             </p>
           </div>
 
-          {/* QUICK LINKS */}
+
           <div className="col-md-2 mb-4">
-            <h5>Quick Links</h5>
+            <h4>Quick Links</h4>
+              <h5>For Students</h5>
             <ul className="list-unstyled">
               <li><a href="#" className="footer-link">Home</a></li>
               <li><a href="#" className="footer-link">Browse Jobs</a></li>
@@ -29,7 +33,7 @@ const Footer = () => {
             </ul>
           </div>
 
-          {/* FOR RECRUITERS */}
+   
           <div className="col-md-3 mb-4">
             <h5>For Recruiters</h5>
             <ul className="list-unstyled">

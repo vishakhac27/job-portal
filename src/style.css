@@ -10,7 +10,42 @@ body,
   width:100%;
   min-height:100%;
 }
+.text-purple {
+  color: #6f42c1;
+}
 
+.text-orange {
+  color: #ff6b35;
+}
+
+.logo-icon {
+  width: 45px;
+  height: 45px;
+  background: linear-gradient(135deg, #6f42c1, #8b5cf6);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 18px;
+  box-shadow: 0 4px 12px rgba(111, 66, 193, 0.3);
+}
+
+.nav-link {
+  transition: 0.3s;
+}
+
+.nav-link:hover {
+  color: #6f42c1 !important;
+}
+
+.hero {
+  min-height: 100vh;
+  padding-top: 100px;
+}
+html {
+  scroll-behavior: smooth;
+}
 .hero{
   min-height:100vh;
   background: linear-gradient(
@@ -19,7 +54,7 @@ body,
     #C8A2FF 40%,
     #6A0DAD 100%
   );
-  padding:60px 0;
+  padding:10px 0;
   position:relative;
   overflow:hidden;
 }
@@ -235,12 +270,7 @@ body,
   border-radius:12px;
 }
 
-.btn-purple{
-  background:#6A0DAD;
-  color:white;
-  border:none;
-  border-radius:12px;
-}
+
 
 .btn-purple:hover{
   background:#4B0082;
@@ -314,7 +344,9 @@ body,
 .btn-purple {
   background: #6A0DAD;
   color: white;
-  border: none;
+
+
+
 }
 
 .btn-purple:hover {
@@ -440,6 +472,77 @@ body,
   border-radius: 50%;
   filter: blur(30px);
   z-index: 0;
+}
+
+
+.section-badge {
+  background: rgba(111, 66, 193, 0.12);
+  color: #6f42c1;
+  padding: 8px 18px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.section-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.section-subtitle {
+  color: #666;
+  font-size: 1.1rem;
+}
+
+.about-section {
+  padding-top: 100px;
+}
+
+.about-card {
+  background: white;
+  padding: 30px;
+  border-radius: 20px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(111, 66, 193, 0.08);
+  transition: all 0.3s ease;
+}
+
+.about-card svg {
+  color: #6f42c1;
+  margin-bottom: 15px;
+}
+
+.about-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(111, 66, 193, 0.15);
+}
+
+.contact-section {
+  padding-top: 80px;
+  padding-bottom: 80px;
+}
+
+.contact-card {
+  background: white;
+  border-radius: 25px;
+  padding: 40px;
+  box-shadow: 0 10px 30px rgba(111, 66, 193, 0.08);
+}
+
+.custom-input {
+  border-radius: 12px;
+  padding: 14px;
+  border: 1px solid #ddd;
+}
+
+.custom-input:focus {
+  border-color: #6f42c1;
+  box-shadow: 0 0 0 0.2rem rgba(111, 66, 193, 0.15);
+}
+
+html {
+  scroll-behavior: smooth;
 }
 @media (max-width: 768px) {
   .dashboard-content {

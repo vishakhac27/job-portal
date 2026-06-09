@@ -33,14 +33,14 @@ const Applicants = ({ user }) => {
       </div>
 
       {/* FILTER BAR */}
-      <div className="card shadow-sm border-0 p-3 mb-3 d-flex flex-row gap-2">
+      <div className="card shadow-sm  p-3 mb-3 d-flex flex-row gap-2">
 
         {["All", "Applied", "Shortlisted", "Rejected"].map((status) => (
           <button
             key={status}
-            className={`btn btn-sm ${
-              filter === status ? "btn-primary" : "btn-outline-primary"
-            }`}
+           className={`btn btn-sm ${
+  filter === status ? "btn-purple" : "btn-outline-purple"
+}`}
             onClick={() => setFilter(status)}
           >
             {status}
