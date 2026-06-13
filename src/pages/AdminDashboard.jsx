@@ -32,7 +32,7 @@ const AdminDashboard = () => {
   return (
     <div>
 
-      {/* NAVBAR */}
+   
       <Navbar
         user={user}
         onLogout={handleLogout}
@@ -40,15 +40,11 @@ const AdminDashboard = () => {
       />
 
       <div className="d-flex">
-
-        {/* SIDEBAR */}
         <Sidebar
           role="admin"
           activeTab={activeTab}
           setActiveTab={setActiveTab}
         />
-
-        {/* MAIN CONTENT */}
         <main className="dashboard-content p-4 w-100">
 
           {activeTab === "dashboard" && (

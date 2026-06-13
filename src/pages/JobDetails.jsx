@@ -24,7 +24,7 @@ const JobDetails = () => {
   return (
     <div className="container mt-4">
 
-      {/* HEADER CARD */}
+
       <div
         className="card shadow-sm border-0 p-4 mb-4 text-white"
         style={{
@@ -36,12 +36,12 @@ const JobDetails = () => {
         <p className="mb-0 opacity-75">{job.company}</p>
       </div>
 
-      {/* DETAILS */}
+     
       <div className="card shadow-sm border-0 p-4">
 
         <div className="row">
 
-          {/* LEFT SIDE */}
+     
           <div className="col-md-8">
 
             <h5 className="mb-3">Job Description</h5>
@@ -60,7 +60,7 @@ const JobDetails = () => {
 
           </div>
 
-          {/* RIGHT SIDE */}
+        
           <div className="col-md-4">
 
             <div className="p-3 border rounded mb-3">
@@ -84,7 +84,7 @@ const JobDetails = () => {
 
         </div>
 
-        {/* BUTTONS */}
+    
         <div className="d-flex gap-2 mt-4">
 
           <button

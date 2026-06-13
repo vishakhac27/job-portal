@@ -53,16 +53,12 @@ const PostJob = ({ user }) => {
 
   return (
     <div className="container-fluid">
-
-      {/* HEADER */}
       <div className="card border-0 shadow-sm p-4 mb-4 welcome-card">
         <h2 className="fw-bold">🚀 Create a Job Posting</h2>
         <p className="text-muted mb-0">
           Attract top talent with a clear and structured job post
         </p>
       </div>
-
-      {/* FORM CARD */}
       <div
         className="card border-0 shadow-lg p-4"
         style={{
@@ -150,7 +146,7 @@ const PostJob = ({ user }) => {
 
           </div>
 
-          {/* BUTTON */}
+        
          
   <button
   className="btn btn-purple mt-4 py-2 fw-bold "

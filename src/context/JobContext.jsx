@@ -24,19 +24,14 @@ export const JobProvider = ({ children }) => {
     setCompanyProfileState(safeParse("companyProfile", {}));
   }, []);
 
-  // 🔥 JOBS
   const setJobs = (data) => {
     setJobsState(data);
     localStorage.setItem("jobs", JSON.stringify(data));
   };
-
-  // 🔥 APPLICANTS
   const setApplicants = (data) => {
     setApplicantsState(data);
     localStorage.setItem("applicants", JSON.stringify(data));
   };
-
-  // 🔥 COMPANY PROFILE
   const setCompanyProfile = (data) => {
     setCompanyProfileState(data);
     localStorage.setItem("companyProfile", JSON.stringify(data));

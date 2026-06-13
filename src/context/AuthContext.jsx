@@ -17,9 +17,9 @@ export const AuthProvider = ({ children }) => {
   };
 
   const logout = () => {
-    setUser(null);                    // clear state
-    localStorage.removeItem("user");  // clear storage
-    window.location.href = "/login";  // force redirect (VERY IMPORTANT)
+    setUser(null);                   
+    localStorage.removeItem("user");  
+    window.location.href = "/login";  
   };
 
   return (

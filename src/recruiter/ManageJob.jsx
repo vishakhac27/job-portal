@@ -62,7 +62,7 @@ const ManageJobs = ({ user }) => {
   return (
     <div className="container-fluid">
 
-      {/* HEADER */}
+  
       <div className="card welcome-card shadow-sm border-0 p-4 mb-4">
         <h2 className="fw-bold">Manage Your Jobs ⚡</h2>
         <p className="text-muted mb-0">
@@ -70,7 +70,7 @@ const ManageJobs = ({ user }) => {
         </p>
       </div>
 
-      {/* SEARCH */}
+
       <div className="card shadow-sm border-0 p-3 mb-3">
         <input
           className="form-control"
@@ -80,7 +80,7 @@ const ManageJobs = ({ user }) => {
         />
       </div>
 
-      {/* EDIT FORM */}
+   
       {editJobId && (
         <div className="card p-4 shadow-sm mb-3 border-0">
           <h4>Edit Job ✏️</h4>
@@ -101,7 +101,7 @@ const ManageJobs = ({ user }) => {
         </div>
       )}
 
-      {/* JOB LIST */}
+   
       {filteredJobs.length === 0 ? (
         <div className="card p-4 text-center shadow-sm border-0">
           <h5>No jobs found 😕</h5>

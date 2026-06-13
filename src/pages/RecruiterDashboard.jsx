@@ -21,7 +21,6 @@ const RecruiterDashboard = () => {
     navigate("/");
   };
 
-  // 🔥 TABS CONFIG
   const recruiterTabs = [
     { key: "home", label: "Dashboard", component: Home },
     { key: "post", label: "Post Job", component: PostJob },
@@ -30,11 +29,9 @@ const RecruiterDashboard = () => {
     { key: "company", label: "Company Profile", component: CompanyProfile },
   ];
 
-  // 🔥 Get active component dynamically
   const ActiveComponent =
     recruiterTabs.find((tab) => tab.key === activeTab)?.component;
 
-  // 🔥 Page titles dynamically
   const pageTitles = recruiterTabs.reduce((acc, tab) => {
     acc[tab.key] = tab.label;
     return acc;
@@ -42,23 +39,17 @@ const RecruiterDashboard = () => {
 
   return (
     <div>
-
-      {/* NAVBAR */}
       <Navbar
         user={user}
         onLogout={handleLogout}
         title={pageTitles[activeTab]}
       />
-
-      {/* SIDEBAR */}
       <Sidebar
         activeTab={activeTab}
         setActiveTab={setActiveTab}
         role={user?.role}
-        tabs={recruiterTabs}   // 🔥 IMPORTANT
+        tabs={recruiterTabs}   
       />
-
-      {/* MAIN CONTENT */}
       <main className="dashboard-content">
         {ActiveComponent && <ActiveComponent user={user} />}
       </main>

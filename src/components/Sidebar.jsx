@@ -17,7 +17,7 @@ const Sidebar = ({ activeTab, setActiveTab, role }) => {
     </div>
   );
 
-  // ================= STUDENT =================
+ 
   const studentMenu = (
     <>
       <h4 className="sidebar-heading">Student Panel</h4>
@@ -28,7 +28,7 @@ const Sidebar = ({ activeTab, setActiveTab, role }) => {
     </>
   );
 
-  // ================= RECRUITER =================
+ 
   const recruiterMenu = (
     <>
       <h4 className="sidebar-heading">Recruiter Panel</h4>
@@ -40,7 +40,6 @@ const Sidebar = ({ activeTab, setActiveTab, role }) => {
     </>
   );
 
-  // ================= ADMIN =================
   const adminMenu = (
     <>
       <h4 className="sidebar-heading">Admin Panel</h4>
@@ -52,7 +51,7 @@ const Sidebar = ({ activeTab, setActiveTab, role }) => {
 
   return (
     <>
-      {/* Mobile Toggle */}
+    
       <button
         className="sidebar-toggle"
         onClick={() => setIsOpen(!isOpen)}

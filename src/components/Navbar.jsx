@@ -14,12 +14,12 @@ const Navbar = ({ title }) => {
         zIndex: 1000,
       }}
     >
-      {/* LEFT */}
+  
       <div>
         <h5 className="mb-0 fw-bold">{title}</h5>
       </div>
 
-      {/* RIGHT */}
+   
       <div className="d-flex align-items-center gap-3 flex-wrap mt-2 mt-md-0">
         <div className="text-md-end">
           <div className="fw-semibold">

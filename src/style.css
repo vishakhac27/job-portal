@@ -59,7 +59,7 @@ html {
   overflow:hidden;
 }
 
-/* Decorative Circle */
+
 .hero::before{
   content:"";
   position:absolute;
@@ -75,7 +75,7 @@ html {
   max-width:1200px;
 }
 
-/* Badge */
+
 .hero-badge{
   background:white;
   color:#6A0DAD;
@@ -86,7 +86,7 @@ html {
   box-shadow:0 4px 12px rgba(0,0,0,0.08);
 }
 
-/* Heading */
+
 .hero h1{
   font-size:4rem;
   font-weight:800;
@@ -95,7 +95,7 @@ html {
   line-height:1.1;
 }
 
-/* Subtitle */
+
 .hero-subtitle{
   max-width:700px;
   margin:20px auto;
@@ -103,7 +103,7 @@ html {
   color:#333;
 }
 
-/* Search */
+
 .search-box{
   max-width:650px;
   margin:30px auto;
@@ -124,7 +124,7 @@ html {
   font-weight:600;
 }
 
-/* Buttons */
+
 .btn-purple{
   background:#6A0DAD;
   color:white;
@@ -136,7 +136,7 @@ html {
   color:white;
 }
 
-/* Stats */
+
 .row.text-center.mt-5 h2{
   color:#4B0082;
   font-size:3rem;
@@ -148,7 +148,7 @@ html {
   color:#222;
 }
 
-/* Feature Cards */
+
 .feature-card{
   background:white;
   color:#333;
@@ -372,7 +372,6 @@ html {
   overflow: hidden;
 }
 
-/* subtle glowing effect */
 .footer::before {
   content: "";
   position: absolute;
@@ -397,7 +396,6 @@ html {
   filter: blur(70px);
 }
 
-/* text styling */
 .footer h3,
 .footer h5 {
   color: #ffffff;
@@ -409,7 +407,6 @@ html {
   color: rgba(255, 255, 255, 0.8);
 }
 
-/* links */
 .footer-link {
   display: block;
   color: rgba(255, 255, 255, 0.85);
@@ -421,17 +418,14 @@ html {
 
   position: relative;
 
-  /* smooth animation base */
   transition: all 0.3s ease;
 }
 
-/* hover effect (clean slide + glow) */
 .footer-link:hover {
   color: #ffffff;
   transform: translateX(6px);
 }
 
-/* underline animation (smooth expand) */
 .footer-link::after {
   content: "";
   position: absolute;
@@ -551,7 +545,7 @@ html {
   }
 }
 
-/* Mobile */
+
 @media(max-width:768px){
 
   .hero h1{

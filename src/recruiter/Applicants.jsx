@@ -6,7 +6,7 @@ const Applicants = ({ user }) => {
   const { applicants, setApplicants } = useJobContext();
   const [filter, setFilter] = useState("All");
 
-  // Update status
+
   const updateStatus = (id, status) => {
     const updated = applicants.map((app) =>
       app.id === id ? { ...app, status } : app
@@ -15,7 +15,7 @@ const Applicants = ({ user }) => {
     setApplicants(updated);
   };
 
-  // Filter logic
+
   const filteredApplicants =
     filter === "All"
       ? applicants
@@ -24,7 +24,7 @@ const Applicants = ({ user }) => {
   return (
     <div className="container-fluid">
 
-      {/* HEADER */}
+    
       <div className="card welcome-card shadow-sm border-0 p-4 mb-4">
         <h2 className="fw-bold">Applications 📩</h2>
         <p className="text-muted mb-0">
@@ -32,7 +32,7 @@ const Applicants = ({ user }) => {
         </p>
       </div>
 
-      {/* FILTER BAR */}
+   
       <div className="card shadow-sm  p-3 mb-3 d-flex flex-row gap-2">
 
         {["All", "Applied", "Shortlisted", "Rejected"].map((status) => (
@@ -49,7 +49,7 @@ const Applicants = ({ user }) => {
 
       </div>
 
-      {/* EMPTY STATE */}
+  
       {filteredApplicants.length === 0 ? (
         <div className="card p-4 text-center shadow-sm border-0">
           <h5>No applications found 😕</h5>
@@ -61,7 +61,7 @@ const Applicants = ({ user }) => {
             className="card p-3 mb-3 shadow-sm border-0 job-card"
           >
 
-            {/* TOP ROW */}
+       
             <div className="d-flex justify-content-between align-items-center">
 
               <div>
@@ -69,7 +69,7 @@ const Applicants = ({ user }) => {
                 <p className="mb-0 text-muted">{app.email}</p>
               </div>
 
-              {/* STATUS BADGE */}
+           
               <span
                 className={`badge ${
                   app.status === "Shortlisted"
@@ -84,12 +84,12 @@ const Applicants = ({ user }) => {
 
             </div>
 
-            {/* JOB INFO */}
+          
             <p className="mt-2 mb-1">
               <strong>Applied For:</strong> {app.jobTitle}
             </p>
 
-            {/* ACTION BUTTONS */}
+         
             <div className="mt-3 d-flex gap-2 flex-wrap">
 
               <button

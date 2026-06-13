@@ -34,8 +34,6 @@
   top: -100px;
   right: -100px;
 }
-
-/* Login card */
 .login-card {
   width: 420px;
   border-radius: 20px;
@@ -47,14 +45,11 @@
 
 
 }
-
-/* Heading */
 .text-purple {
   color: #4B0082;
   font-weight: 700;
 }
 
-/* Inputs */
 .login-card .form-control,
 .login-card .form-select {
   border-radius: 12px;
@@ -68,7 +63,6 @@
   box-shadow: 0 0 0 0.2rem rgba(106,13,173,0.15);
 }
 
-/* Button */
 .btn-purple {
   background-color: #6A0DAD;
   color: white;
@@ -85,9 +79,6 @@
   transform: translateY(-2px);
 }
 
-/* =========================
-   TABLET
-========================= */
 @media (max-width: 768px) {
   .login-page {
     padding: 20px;
@@ -107,9 +98,6 @@
   }
 }
 
-/* =========================
-   MOBILE
-========================= */
 @media (max-width: 576px) {
   .login-page {
     padding: 15px;
@@ -149,9 +137,6 @@
   }
 }
 
-/* =========================
-   VERY SMALL DEVICES
-========================= */
 @media (max-width: 360px) {
   .login-card {
     padding: 15px;

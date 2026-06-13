@@ -36,11 +36,8 @@ const Login = () => {
 
     const users = JSON.parse(localStorage.getItem("users")) || [];
 
-    // =========================
-    // LOGIN
-    // =========================
     if (isLogin) {
-      // Admin Login
+   
       if (
         form.email === "admin@talenthub.com" &&
         form.password === "admin123" &&
@@ -75,11 +72,9 @@ const Login = () => {
       localStorage.setItem("user", JSON.stringify(foundUser));
     }
 
-    // =========================
-    // REGISTER
-    // =========================
+
     else {
-      // Prevent Admin Registration
+     
       if (form.role === "admin") {
         alert("Admin account cannot be registered.");
         return;
@@ -115,9 +110,7 @@ const Login = () => {
       );
     }
 
-    // =========================
-    // REDIRECT
-    // =========================
+ 
     if (form.role === "student") {
       navigate("/studentDashboard");
     } else if (form.role === "recruiter") {

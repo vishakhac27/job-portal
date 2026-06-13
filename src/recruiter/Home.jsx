@@ -20,7 +20,7 @@ const shortlisted = applicants?.filter(
   return (
     <div className="container-fluid">
 
-      {/* WELCOME */}
+   
       <div className="card welcome-card shadow-sm border-0 p-4 mb-4">
         <h2 className="fw-bold">
           Welcome Back, {user?.name || "Recruiter"} 👋
@@ -30,7 +30,6 @@ const shortlisted = applicants?.filter(
         </p>
       </div>
 
-      {/* STATS */}
       <div className="row g-4">
 
         <div className="col-md-3">
@@ -63,7 +62,7 @@ const shortlisted = applicants?.filter(
 
       </div>
 
-      {/* RECENT ACTIVITY (dynamic) */}
+  
       <div className="card shadow-sm border-0 mt-4">
         <div className="card-body">
 
@@ -112,7 +111,7 @@ const shortlisted = applicants?.filter(
         </div>
       </div>
 
-      {/* TIPS */}
+    
       <div className="card shadow-sm border-0 mt-4">
         <div className="card-body">
           <h5>Hiring Tips</h5>

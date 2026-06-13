@@ -4,8 +4,6 @@ import Navbar from "../components/Navbar";
 import Sidebar from "../components/Sidebar";
 import Footer from "../components/Footer";
 import '../style.css'
-
-// Student Pages
 import Home from "../student/Home";
 import BrowseJobs from "../student/BrowseJob";
 import AppliedJobs from "../student/AppliedJob";

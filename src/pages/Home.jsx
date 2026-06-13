@@ -115,8 +115,6 @@ const Home = () => {
               Discover opportunities, connect with recruiters, and take the
               next step in your career.
             </p>
-
-            {/* SEARCH */}
             <div className="search-box mt-4">
               <input
                 type="text"
@@ -127,8 +125,6 @@ const Home = () => {
                 Search
               </button>
             </div>
-
-            {/* BUTTONS */}
             <div className="mt-4">
               <button
                 className="btn btn-purple btn-lg me-3"
@@ -145,8 +141,6 @@ const Home = () => {
               </button>
             </div>
           </motion.div>
-
-          {/* STATS */}
           <div className="row text-center mt-5">
             <div className="col-md-4">
               <h2>500+</h2>
@@ -164,7 +158,6 @@ const Home = () => {
             </div>
           </div>
 
-          {/* FEATURES */}
           <motion.div
             className="row mt-5 g-4"
             variants={containerVariants}

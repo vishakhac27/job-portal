@@ -33,7 +33,7 @@ const CompanyProfile = ({ user }) => {
   const handleSave = (e) => {
     e.preventDefault();
 
-    // ✅ GLOBAL UPDATE (NO LOCAL STORAGE)
+  
     setCompanyProfile(profile);
 
     setIsEditing(false);
@@ -43,20 +43,19 @@ const CompanyProfile = ({ user }) => {
   return (
     <div className="container-fluid">
 
-      {/* HEADER */}
+   
       <div className="card welcome-card shadow-sm border-0 p-4 mb-4">
         <h2 className="fw-bold">Company Profile 🏢</h2>
         <p className="text-muted mb-0">
           Manage your company identity visible to job seekers
         </p>
       </div>
-
-      {/* CONTENT CARD */}
+\
       <div className="card shadow-sm border-0 p-4">
 
         {!isEditing ? (
           <>
-            {/* VIEW MODE */}
+          
 
             <div className="row g-3">
 
@@ -117,7 +116,7 @@ const CompanyProfile = ({ user }) => {
           </>
         ) : (
           <>
-            {/* EDIT MODE */}
+           
 
             <h5 className="mb-3">Edit Company Information</h5>
 

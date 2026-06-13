@@ -61,12 +61,10 @@
   transition: 0.3s;
 }
 
-/* Toggle Button */
 .sidebar-toggle {
   display: none;
 }
 
-/* Mobile Responsive */
 @media (max-width: 768px) {
   .sidebar-toggle {
     display: block;

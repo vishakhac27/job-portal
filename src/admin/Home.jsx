@@ -16,7 +16,6 @@ const Home = ({ users, jobs }) => {
   return (
     <div className="container-fluid">
 
-      {/* WELCOME CARD */}
       <div className="card shadow-sm border-0 p-4 mb-4">
         <h2 className="fw-bold">
           🛡️ Admin Control Panel
@@ -26,8 +25,6 @@ const Home = ({ users, jobs }) => {
           Monitor users, manage jobs, and control platform activity from one place.
         </p>
       </div>
-
-      {/* STATS */}
       <div className="row g-4">
 
         <div className="col-md-3">
@@ -67,8 +64,6 @@ const Home = ({ users, jobs }) => {
         </div>
 
       </div>
-
-      {/* RECENT ACTIVITY */}
       <div className="card shadow-sm border-0 mt-4">
 
         <div className="card-body">
@@ -86,7 +81,6 @@ const Home = ({ users, jobs }) => {
 
             <tbody>
 
-              {/* Latest Users */}
               {users.slice(0, 3).map((user, index) => (
                 <tr key={index}>
                   <td>
@@ -99,8 +93,6 @@ const Home = ({ users, jobs }) => {
                   </td>
                 </tr>
               ))}
-
-              {/* Latest Jobs */}
               {jobs.slice(0, 3).map((job, index) => (
                 <tr key={index}>
                   <td>
@@ -120,8 +112,6 @@ const Home = ({ users, jobs }) => {
 
         </div>
       </div>
-
-      {/* ADMIN INSIGHTS */}
       <div className="card shadow-sm border-0 mt-4 p-4">
 
         <h5>Admin Insights</h5>
