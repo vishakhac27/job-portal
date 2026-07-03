@@ -1,16 +1,116 @@
-# React + Vite
+# Job Portal (Frontend)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive Job Portal frontend application built with React.js. The application provides separate interfaces for Job Seekers, Recruiters, and Admins to simulate a complete job portal experience.
 
-Currently, two official plugins are available:
+## 🚀 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+### 👤 Job Seeker
+- User Registration & Login
+- Browse Available Jobs
+- Search and Filter Jobs
+- View Job Details
+- Apply for Jobs
+- View Applied Jobs
+- Update Profile
 
-## React Compiler
+### 💼 Recruiter
+- Recruiter Login
+- Dashboard
+- Post New Jobs
+- Edit Job Listings
+- Delete Job Listings
+- View Posted Jobs
+- View Applicants
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+### 🛠️ Admin
+- Admin Login
+- Dashboard
+- Manage Users
+- Manage Recruiters
+- Manage Job Listings
+- View Platform Statistics
 
-## Expanding the ESLint configuration
+## 🛠️ Tech Stack
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React.js
+- React Router DOM
+- JavaScript (ES6+)
+- HTML5
+- CSS3
+- Bootstrap 
+- Local Storage (Mock Authentication & Data)
+
+## 📂 Folder Structure
+
+```
+src/
+│── assets/
+│── components/
+│── admin/
+│── pages/
+│── context/
+│── css/
+│── data/
+│── recruiter/
+|── student/
+|── utils/
+│── App.jsx
+│── main.jsx
+```
+
+## ⚙️ Installation
+
+1. Clone the repository
+
+```bash
+git clone https://github.com/yourusername/job-portal.git
+```
+
+2. Navigate to the project
+
+```bash
+cd job-portal
+```
+
+3. Install dependencies
+
+```bash
+npm install
+```
+
+4. Start the development server
+
+```bash
+npm run dev
+```
+
+5. Open in your browser
+
+```
+http://localhost:5173
+```
+
+## 🎯 Key Highlights
+
+- Role-Based Interface (Admin, Recruiter & User)
+- Responsive Design
+- Protected Routes
+- Dynamic Navigation
+- Clean UI/UX
+- Reusable React Components
+
+## 🔮 Future Enhancements
+
+- Backend Integration
+- JWT Authentication
+- Resume Upload
+- Email Notifications
+- AI Job Recommendations
+- Real-time Chat
+- Interview Scheduling
+
+## 👩‍💻 Author
+
+**Vishakha Chachane**
+
+MCA Graduate | Full Stack Developer
